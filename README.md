@@ -5,7 +5,7 @@
 <p align="right">
   <img src="https://img.shields.io/badge/upon%20my%20shoulders...-4A4A4A?style=for-the-badge">
 </p>
-<img width="3500" height="2684" alt="Image" src="https://github.com/user-attachments/assets/15c00d41-78b0-431d-a0aa-360f48ce2368" />
+<img width="3500" height="2684" alt="Tak berjudul129_20260909121055" src="https://github.com/user-attachments/assets/c781ea44-8f34-450f-8066-db2b279824d4" />
 
 <div align="center">
 <br>
