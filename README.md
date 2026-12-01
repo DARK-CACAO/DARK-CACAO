@@ -15,8 +15,8 @@
 <br>
 <div align="center">
 
-Eve (she/they/them/any)<br>
-ˋ꒰ aqua , 01'  |  INTP . 💭 ꒱ IDN/ENG.<br>
+(he/they/them)<br>
+ˋ꒰ , 01'  |  INTP . 💭 ꒱ IDN/ENG.<br>
 <br>
 “ W͟i͟t͟h͟o͟u͟t͟ s͟h͟o͟w͟i͟n͟g͟ o͟f͟f͟, y͟o͟u͟ a͟l͟r͟e͟a͟d͟y͟ k͟n͟o͟w͟ w͟h͟o͟ i͟'m͟ m͟o͟r͟e͟ i͟n͟t͟o͟. ”
 </div>
