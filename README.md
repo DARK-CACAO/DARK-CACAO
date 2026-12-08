@@ -58,8 +58,7 @@ discussing about s͟h͟i͟p͟s͟, please try to discuss something more u͟s͟e͟
 
 leave your criticism, suggestions, messages, and impressions before entering your journey.<br>
 <sub>
-<a href="https://slepttena.atabook.org">ATABOOK</a> ┆
-<a href="https://www.tiktok.com/@yumegangnam">TIKTOK</a>
+<a href="https://slepttena.atabook.org">ATABOOK</a>
 </sub>
 
 <div align="center">
