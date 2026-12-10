@@ -44,7 +44,7 @@ j͟u͟s͟t͟i͟f͟i͟e͟s͟ a͟l͟l͟ B͟u͟r͟n͟i͟n͟g͟ S͟p͟i͟c͟e͟ s͟h
 
 <p align="center">
 
-fomo.<br>
+FOMO.<br>
 homohobic.<br>
 problematic.<br>
 tr*mp , pr4b0wo supporters.<br>
