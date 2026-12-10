@@ -50,7 +50,7 @@ problematic.<br>
 tr*mp , pr4b0wo supporters.<br>
 rasict.<br>
 spammer.<br>
-policing/anti-ship (please be respectful because people's tastes and opinions are different.) & s͟e͟l͟f͟c͟e͟s͟t͟ shippers (especially shadowvanilla, burningcacao, doublefedora, fruitcake, darklily, darkcest, etc. BIG DNI.)<br>
+policing/anti-ship (please be respectful because people's tastes and opinions are different.) toxic & s͟e͟l͟f͟c͟e͟s͟t͟ shippers (especially shadowvanilla, burningcacao, doublefedora, fruitcake, darklily, darkcest, etc. BIG DNI.)<br>
 discussing about s͟h͟i͟p͟s͟, please try to discuss something more u͟s͟e͟f͟u͟l͟.</p>
 
 </details>
