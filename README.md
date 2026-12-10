@@ -27,7 +27,7 @@
 <p align="center">
 
 teenager person.<br>
-n͟o͟t͟ a͟ m͟u͟l͟t͟i͟f͟a͟n͟d͟o͟m͟ person. (i even forgot what my fandoms are, im sorry 🙏)<br>
+n͟o͟t͟ a͟ m͟u͟l͟t͟i͟f͟a͟n͟d͟o͟m͟ person.<br>
 quite awkward and indifferent to the people around me.<br>
 copycat person. if you feel like your ponies is being copied by me, send my sign atabook/hide me freely.<br>
 a person who g͟e͟t͟s͟ a͟n͟g͟r͟y͟ e͟a͟s͟i͟l͟y͟ but doesnt take it personally.<br>
