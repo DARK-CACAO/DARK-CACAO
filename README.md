@@ -29,10 +29,11 @@
 teenager person.<br>
 n͟o͟t͟ a͟ m͟u͟l͟t͟i͟f͟a͟n͟d͟o͟m͟ person. (i even forgot what my fandoms are, im sorry 🙏)<br>
 quite awkward and indifferent to the people around me.<br>
+copycat person. if you feel like your ponies is being copied by me, send my sign atabook/hide me freely.
 a person who g͟e͟t͟s͟ a͟n͟g͟r͟y͟ e͟a͟s͟i͟l͟y͟ but doesnt take it personally.<br>
 t͟o͟x͟i͟c͟ person. (both w͟o͟r͟d͟s͟  and b͟e͟h͟a͟v͟i͟o͟r͟)<br>
 i hide/block people freely if they are really annoying to me.<br>
-kinda s͟l͟o͟w͟r͟e͟s͟p͟o͟n͟. if you want to say something to me, only w2i (i dont like public chat).<br>
+kinda s͟l͟o͟w͟r͟e͟s͟p͟o͟n͟/often afk. if you want to say something to me, only w2i.<br>
 
 
 j͟u͟s͟t͟i͟f͟i͟e͟s͟ a͟l͟l͟ B͟u͟r͟n͟i͟n͟g͟ S͟p͟i͟c͟e͟ s͟h͟i͟p͟s͟ and neutral with all ships (except in the DNI menu)<br>
